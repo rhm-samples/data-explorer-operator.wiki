@@ -8,14 +8,17 @@ Data Explorer provides ready to use pre-configured data science environment for 
 ### Installation Types
 * **Default**: 
 
-When user installs Data Explorer Operator , the Data Explorer Dashboard is deployed with default configurations. Following that the configurations with which it is deployed:
+When user installs Data Explorer Operator , the Operator deploys Data Explorer Dashboard with default configurations. Following are the default  configurations:
 
 _CPU : 2_
 _Mem: 8Gi_
 
 To access the Dashboard , follow the following steps:
 
-In the Default installation 
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/01.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/02.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/03.png)
+
 
 
 * **Custom**: 
