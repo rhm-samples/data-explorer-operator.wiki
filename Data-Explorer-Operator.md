@@ -8,10 +8,6 @@ Data Explorer provides ready to use pre-configured data science environment for 
 
 ## Table of Contents:
 
-[toc]
-
-[TOC]
-
 ## Pre-Requisites
 
 ### Types of Installation 
