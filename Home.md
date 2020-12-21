@@ -25,7 +25,6 @@ To deploy Data Explorer Dashboard with different CPU and Memory configurations f
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/05.png)
 
 2) Create Data Explorer Dashboard with custom CPU and Memory.
-
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/06.png)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/07.png)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/08.png)
