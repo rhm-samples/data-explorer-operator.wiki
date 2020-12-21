@@ -1,51 +1,85 @@
-
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/Data-Explorer.png)
 
 
 
-Data Explorer provides ready to use pre-configured data science environment for experimentation.Bringing the promise of notebooks to Kubernetes and OpenShift as an Operator pattern. Deploy in the cloud or your data center or local laptop with ready to use data and notebooks without burdening yourself with installation details. You can work as team or use your own project namespace.
-*** 
+Data Explorer provides ready to use pre-configured data science environment for experimentation. Bringing the promise of notebooks to Kubernetes and OpenShift as an Operator pattern. Deploy in the cloud or your data center or local laptop with ready to use data and notebooks without burdening yourself with installation details. You can work as team or use your own project namespace.
 
-Table of Contents
-Pre-Requisites
->> Types of Installation
-How to Install Operator 
-How to access Dashboard.
+***
 
 
-## Installation Types
+<h2> Table of Contents</h2>
 
-### Default: 
 
-When user installs Data Explorer Operator , the Operator deploys Data Explorer Dashboard with default configurations. Following are the default  configurations:
+
+
+
+<h2>Pre-Requisites</h2>
+
+<h3>Types of Installation</h3>
+
+<h4>Default: </h4>
+
+The minimum configuration required to deploy the Data Explorer Dashboard on a cluster are: 
 
 > **_CPU : 2_**
 
 > **_Mem: 8Gi_**
 
-**Note**: This is the minimum CPU and Memory required for the dashboard to function.
+When the user chooses to install the operator from the OCP OperatorHub , the operator automatically installs the Data Explorer with default configuration of 2 CPU and 8Gi RAM.
 
-### Custom: 
-To deploy Data Explorer Dashboard with different CPU and Memory configurations follow the below steps:
+<h4>Custom: </h4>
 
-1) Delete the existing default **DashboardWithJupyterHub** Custom Request.
+To deploy Data Explorer Dashboard with a different CPU and Memory configuration follow the below steps:
+
+1) Once the Operator is installed , delete the existing default **DashboardWithJupyterHub** Custom Resource by following following steps.
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/04.png)
+
+
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/05.PNG)
 
 2) Create Data Explorer Dashboard with custom CPU and Memory.
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/06.PNG)
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/07.PNG)
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/08.PNG)
 
 
 ***
-## How to Access Dashboard
+
+<h2>How to Install Operator </h2>
+
+To Install Data Explorer Operator on your OpenShift Cluster :
+
+1) Login to the OpenShift Cluster We console.
+
+2) Go to OperatorHub 
+
+3) Search for **Data Explorer Operator**
+
+4) Click on the Certified Version of the Operator 
+
+5) To know the various installation options , click on the URL that appears in the Description section.
+
+6) Install the Operator in the desired Namespace and wait for it to Succeed.
+
+<h2>How to Access Dashboard</h2>
 
 To access the Dashboard , follow these steps:
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/01.png)
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/02.png)
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/03.png)
+
+
+
+
+
+
+
 ***
