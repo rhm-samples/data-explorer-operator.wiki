@@ -35,7 +35,7 @@ To deploy Data Explorer Dashboard with different CPU and Memory configurations f
 ***
 ## How to Access Dashboard
 
-To access the Dashboard , follow the below steps:
+To access the Dashboard , follow these steps:
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/01.png)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/02.png)
