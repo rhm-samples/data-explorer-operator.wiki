@@ -1,23 +1,22 @@
+
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/Data-Explorer.png)
 
 
 
 Data Explorer provides ready to use pre-configured data science environment for experimentation. Bringing the promise of notebooks to Kubernetes and OpenShift as an Operator pattern. Deploy in the cloud or your data center or local laptop with ready to use data and notebooks without burdening yourself with installation details. You can work as team or use your own project namespace.
 
-***
-
-
-<h2> Table of Contents</h2>
+## Table of Contents:
 
 
 
+[TOC]
 
+## Pre-Requisites
 
-<h2>Pre-Requisites</h2>
+### Types of Installation 
 
-<h3>Types of Installation</h3>
-
-<h4>Default: </h4>
+#### Default: 
 
 The minimum configuration required to deploy the Data Explorer Dashboard on a cluster are: 
 
@@ -27,7 +26,7 @@ The minimum configuration required to deploy the Data Explorer Dashboard on a cl
 
 When the user chooses to install the operator from the OCP OperatorHub , the operator automatically installs the Data Explorer with default configuration of 2 CPU and 8Gi RAM.
 
-<h4>Custom: </h4>
+#### Custom:
 
 To deploy Data Explorer Dashboard with a different CPU and Memory configuration follow the below steps:
 
@@ -50,7 +49,7 @@ To deploy Data Explorer Dashboard with a different CPU and Memory configuration 
 
 ***
 
-<h2>How to Install Operator </h2>
+## How to Install Operator 
 
 To Install Data Explorer Operator on your OpenShift Cluster :
 
@@ -66,7 +65,7 @@ To Install Data Explorer Operator on your OpenShift Cluster :
 
 6) Install the Operator in the desired Namespace and wait for it to Succeed.
 
-<h2>How to Access Dashboard</h2>
+## How to Access Dashboard
 
 To access the Dashboard , follow these steps:
 
