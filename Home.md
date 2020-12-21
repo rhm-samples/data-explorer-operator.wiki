@@ -24,5 +24,16 @@ To access the Dashboard , follow the following steps:
 
 
 ### Custom: 
+To deploy Data Explorer Dashboard with different CPU and Memory configurations follow the below steps:
 
+***
 ## How to Access Dashbaord
+
+***
+## How to get Support:
+
+ For support open an issue at <https://github.com/rhm-samples/data-explorer-operator/issues>.
+ 
+ OR
+
+ Contact us at <edge@us.ibm.com>
