@@ -21,10 +21,12 @@ When user installs Data Explorer Operator , the Operator deploys Data Explorer D
 To deploy Data Explorer Dashboard with different CPU and Memory configurations follow the below steps:
 
 1) Delete the existing default **DashboardWithJupyterHub** Custom Request.
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/04.png)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/05.PNG)
 
 2) Create Data Explorer Dashboard with custom CPU and Memory.
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/06.PNG)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/07.PNG)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/08.PNG)
