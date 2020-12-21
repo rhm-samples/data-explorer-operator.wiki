@@ -1,5 +1,5 @@
 
-![](blob/master/_images/Data-Explorer.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/Data-Explorer.png)
 <H1> Data Explorer Operator </H1>
 
 
