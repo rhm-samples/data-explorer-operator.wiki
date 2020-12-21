@@ -15,25 +15,28 @@ When user installs Data Explorer Operator , the Operator deploys Data Explorer D
 
 > **_Mem: 8Gi_**
 
+**Note**: This is the minimum CPU and Memory required for the dashboard to function.
+
+### Custom: 
+To deploy Data Explorer Dashboard with different CPU and Memory configurations follow the below steps:
+
+1) Delete the existing default **DashboardWithJupyterHub** Custom Request.
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/04.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/05.png)
+
+2) Create Data Explorer Dashboard with custom CPU and Memory.
+
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/06.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/07.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/08.png)
+
+
+***
+## How to Access Dashbaord
+
 To access the Dashboard , follow the following steps:
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/01.png)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/02.png)
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/03.png)
-
-
-
-### Custom: 
-To deploy Data Explorer Dashboard with different CPU and Memory configurations follow the below steps:
-
 ***
-## How to Access Dashbaord
-
-***
-## How to get Support:
-
- For support open an issue at <https://github.com/rhm-samples/data-explorer-operator/issues>.
- 
- OR
-
- Contact us at <edge@us.ibm.com>
