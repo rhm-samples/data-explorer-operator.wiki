@@ -8,17 +8,11 @@ Data Explorer provides ready to use pre-configured data science environment for 
 
 ## Table of Contents:
 * [Pre-Requisites](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#pre-requisites)
-  * [Types of Installation](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#types-of-installation)
-    * [Default](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#default)
-    * [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
 * [How to Install Operator](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-install-operator)
 * [How to Access Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-access-dashboard)
+* [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
 
 ## Pre-Requisites
-
-### Types of Installation 
-
-#### Default: 
 
 The minimum configuration required to deploy the Data Explorer Dashboard on a cluster are: 
 
@@ -27,27 +21,6 @@ The minimum configuration required to deploy the Data Explorer Dashboard on a cl
 > **_Mem: 8Gi_**
 
 When the user chooses to install the operator from the OCP OperatorHub , the operator automatically installs the Data Explorer with default configuration of 2 CPU and 8Gi RAM.
-
-#### Custom:
-
-To deploy Data Explorer Dashboard with a different CPU and Memory configuration follow the below steps:
-
-1) Once the Operator is installed , delete the existing default **DashboardWithJupyterHub** Custom Resource by following following steps.
-
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/04.png)
-
-
-
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/05.PNG)
-
-2) Create Data Explorer Dashboard with custom CPU and Memory.
-
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/06.PNG)
-
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/07.PNG)
-
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/08.PNG)
-
 
 ***
 
@@ -91,10 +64,27 @@ To access the Dashboard , follow these steps:
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/03.png)
 
+***
+
+#### Custom:
+
+To deploy Data Explorer Dashboard with a different CPU and Memory configuration follow the below steps:
+
+1) Once the Operator is installed , delete the existing default **DashboardWithJupyterHub** Custom Resource by following following steps.
+
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/04.png)
 
 
 
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/05.PNG)
 
+2) Create Data Explorer Dashboard with custom CPU and Memory.
+
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/06.PNG)
+
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/07.PNG)
+
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/08.PNG)
 
 
 ***
