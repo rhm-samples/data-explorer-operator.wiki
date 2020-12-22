@@ -12,6 +12,11 @@ Data Explorer provides ready to use pre-configured data science environment for 
 * [How to Access Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-access-dashboard)
 * [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
 
+
+## OpenShift Cluster:
+
+To Install Data Explorer Operator and Explore the Dashboard features , users can bring in their own OpenShift cluster or request for a cluster at   
+[OpenLabs]<https://developer.ibm.com/openlabs/openshift>
 ## Pre-Requisites
 
 The minimum configuration required to deploy the Data Explorer Dashboard on a cluster are: 
