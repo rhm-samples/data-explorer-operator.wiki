@@ -10,7 +10,7 @@ Data Explorer provides ready to use pre-configured data science environment for 
 * [Pre-Requisites](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#pre-requisites)
 * [How to Install Operator](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-install-operator)
 * [How to Access Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-access-dashboard)
-* [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
+* [How to create a Custom Configured Data Explorer Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
 
 
 ## OpenShift Cluster
@@ -71,7 +71,7 @@ To access the Dashboard , follow these steps:
 
 ***
 
-## How to create a Custom Configured Data Explorer Dashboard:
+## How to create a Custom Configured Data Explorer Dashboard
 
 To deploy Data Explorer Dashboard with a different CPU and Memory configuration follow the below steps:
 
