@@ -7,7 +7,12 @@
 Data Explorer provides ready to use pre-configured data science environment for experimentation. Bringing the promise of notebooks to Kubernetes and OpenShift as an Operator pattern. Deploy in the cloud or your data center or local laptop with ready to use data and notebooks without burdening yourself with installation details. You can work as team or use your own project namespace.
 
 ## Table of Contents:
-[Pre-Requisites](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#pre-requisites)
+* [Pre-Requisites](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#pre-requisites)
+> [Types of Installation](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#types-of-installation)
+> > [Default](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#default)
+> > [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
+* [How to Install Operator](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-install-operator)
+* [How to Access Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-access-dashboard)
 
 ## Pre-Requisites
 
