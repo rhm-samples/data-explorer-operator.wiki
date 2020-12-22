@@ -8,9 +8,9 @@ Data Explorer provides ready to use pre-configured data science environment for 
 
 ## Table of Contents:
 * [Pre-Requisites](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#pre-requisites)
-> [Types of Installation](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#types-of-installation)
-> > [Default](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#default)
-> > [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
+  * [Types of Installation](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#types-of-installation)
+    * [Default](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#default)
+    * [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
 * [How to Install Operator](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-install-operator)
 * [How to Access Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-access-dashboard)
 
