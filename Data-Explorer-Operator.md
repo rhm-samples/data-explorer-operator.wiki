@@ -15,16 +15,17 @@ Data Explorer provides ready to use pre-configured data science environment for 
 
 ## OpenShift Cluster:
 
-To Install Data Explorer Operator and Explore the Dashboard features , users can bring in their own OpenShift cluster or request for a cluster [here](https://developer.ibm.com/openlabs/openshift)
+To Install Data Explorer Operator and Explore the Dashboard features , users can bring in their own OpenShift cluster or request for a cluster [here.](https://developer.ibm.com/openlabs/openshift)
+
 ## Pre-Requisites
 
-The minimum configuration required to deploy the Data Explorer Dashboard on a cluster are: 
+The minimum configuration required to deploy the Data Explorer Dashboard on an OpenShift cluster are: 
 
 > **_CPU : 2_**
 
 > **_Mem: 8Gi_**
 
-When the user chooses to install the operator from the OCP OperatorHub , the operator automatically installs the Data Explorer with default configuration of 2 CPU and 8Gi RAM.
+When the user chooses to install the operator from the OpenShift Container Platform's OperatorHub , the operator automatically installs the Data Explorer with a default configuration of 2 CPU and 8Gi RAM.
 
 ***
 
