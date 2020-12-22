@@ -13,9 +13,9 @@ Data Explorer provides ready to use pre-configured data science environment for 
 * [Custom](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
 
 
-## OpenShift Cluster:
+## OpenShift Cluster
 
-To Install Data Explorer Operator and Explore the Dashboard features , users can bring in their own OpenShift cluster or request for a cluster [here.](https://developer.ibm.com/openlabs/openshift)
+To Install Data Explorer Operator and Explore the Data Explorer Dashboard features , users can bring in their own OpenShift cluster or request for a cluster [here.](https://developer.ibm.com/openlabs/openshift)
 
 ## Pre-Requisites
 
