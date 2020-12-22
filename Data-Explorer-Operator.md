@@ -16,7 +16,7 @@ Data Explorer provides ready to use pre-configured data science environment for 
 ## OpenShift Cluster:
 
 To Install Data Explorer Operator and Explore the Dashboard features , users can bring in their own OpenShift cluster or request for a cluster at   
-[OpenLabs]<https://developer.ibm.com/openlabs/openshift>
+[here](https://developer.ibm.com/openlabs/openshift)
 ## Pre-Requisites
 
 The minimum configuration required to deploy the Data Explorer Dashboard on a cluster are: 
