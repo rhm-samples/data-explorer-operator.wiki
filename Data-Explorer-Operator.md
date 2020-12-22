@@ -34,7 +34,7 @@ To Install Data Explorer Operator on your OpenShift Cluster :
 
 3) Search for **Data Explorer Operator**
 
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/09.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/09.PNG)
 
 4) Click on the Certified Version of the Operator 
 
