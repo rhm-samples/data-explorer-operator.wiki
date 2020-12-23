@@ -85,7 +85,7 @@ To access the Dashboard , follow these steps:
 
 ***
 
-## How to create a Custom Configured Data Explorer Dashboard
+## How to create a Data Explorer Dashboard with custom CPU and Memory values
 
 To deploy Data Explorer Dashboard with a different CPU and Memory configuration follow the below steps:
 
