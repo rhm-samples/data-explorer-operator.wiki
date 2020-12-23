@@ -55,7 +55,7 @@ To Install Data Explorer Operator on your OpenShift Cluster :
 
 4) Click on the Certified Version of the Operator 
 
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/09.PNG)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/09-new.PNG)
 
 5) To know the various installation options , click on the URL that appears in the Description section.
 
