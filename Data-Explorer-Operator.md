@@ -82,6 +82,8 @@ To access the Dashboard , follow these steps:
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/03.png)
 
+### Explore Dashboard:
+
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/19.png)
 
 ***
