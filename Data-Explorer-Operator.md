@@ -11,7 +11,7 @@ Data Explorer provides ready to use pre-configured data science environment for 
 * [OpenShift Cluster](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#openshift-cluster)
 * [Pre-Requisites](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#pre-requisites)
 * [How to Install Operator](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-install-operator)
-* [How to Access Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-access-dashboard)
+* [How to Access Data Explorer Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#how-to-access-dashboard)
 * [How to create a Custom Configured Data Explorer Dashboard](https://github.com/rhm-samples/data-explorer-operator/wiki/Data-Explorer-Operator#custom)
 ***
 
@@ -72,7 +72,7 @@ To Install Data Explorer Operator on your OpenShift Cluster :
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/14.png)
 
 
-## How to Access Dashboard
+## How to Access Data Explorer Dashboard
 
 To access the Dashboard , follow these steps:
 
