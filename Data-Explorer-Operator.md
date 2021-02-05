@@ -92,7 +92,7 @@ To access the Dashboard , follow these steps:
 
 To deploy Data Explorer Dashboard with a different CPU and Memory configuration follow the below steps:
 
-1) Once the Operator is installed , delete the existing default **DashboardWithJupyterHub** Custom Resource by following following steps.
+1) Once the Operator is installed , delete the existing default **DashboardWithJupyterLab** Custom Resource by following following steps.
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/04.png)
 
