@@ -69,7 +69,7 @@ To Install Data Explorer Operator on your OpenShift Cluster :
 
 ![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/13.png)
 
-![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/14-11.png)
+![](https://github.com/rhm-samples/data-explorer-operator/raw/main/_images/14-11.PNG)
 
 
 ## How to Access Data Explorer Dashboard
